@@ -6,25 +6,54 @@ export default function Footer() {
 
     const footerNavs = [
         {
-            label: "Resources",
+            label: "Footwears",
             items: [
                 {
-                    href: 'javascript:void()',
-                    name: 'contact'
+                    href: '/products',
+                    name: 'Sandals'
                 },
                 {
-                    href: 'javascript:void()',
-                    name: 'Support'
+                    href: '/products',
+                    name: 'Clogs'
                 },
                 {
-                    href: 'javascript:void()',
-                    name: 'Documentation'
+                    href: '/products',
+                    name: 'Formal Shoe'
                 },
                 {
-                    href: 'javascript:void()',
-                    name: 'Pricing'
+                    href: '/products',
+                    name: 'Sports Shoe'
+                },
+                {
+                    href: '/products',
+                    name: 'School Editions '
                 },
             ],
+        },
+        {
+            label: "Bags",
+            items: [
+                {
+                    href: '/products',
+                    name: 'Handbag/ Shoulder Bag'
+                },
+                {
+                    href: '/products',
+                    name: 'Everyday Use Bags'
+                },
+                {
+                    href: '/products',
+                    name: 'Formal and Business Bags'
+                },
+                {
+                    href: '/products',
+                    name: 'Travel /Outdoor and Adventure Bags'
+                },
+                {
+                    href: '/products',
+                    name: 'Specialized Bags'
+                },
+            ]
         },
         {
             label: "About",
@@ -44,27 +73,6 @@ export default function Footer() {
                 {
                     href: 'javascript:void()',
                     name: 'About US'
-                },
-            ]
-        },
-        {
-            label: "Explore",
-            items: [
-                {
-                    href: 'javascript:void()',
-                    name: 'Showcase'
-                },
-                {
-                    href: 'javascript:void()',
-                    name: 'Roadmap'
-                },
-                {
-                    href: 'javascript:void()',
-                    name: 'Languages'
-                },
-                {
-                    href: 'javascript:void()',
-                    name: 'Blog'
                 },
             ]
         },
@@ -192,7 +200,7 @@ export default function Footer() {
 
                         <a href="https://exmedia.in" target="_blank">
 
-                            <p className="text-gray-600 font-semibold hover:text-pink-700 sm:mt-0 pb-8 text-center sm:text-start ">Powerd By Ex-Media</p>
+                            <p className="text-gray-600 font-semibold hover:text-pink-700 sm:mt-0 pb-8 text-center sm:text-start ">Powerd By ExMedia</p>
 
                         </a>
 
