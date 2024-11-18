@@ -3,6 +3,13 @@ export default function Privacy() {
   return (
     <>
       
+      <style>
+        {`
+          ul {
+            padding-left: 2rem;
+          }
+        `}
+      </style>
 
       <div className="mx-auto max-w-7xl px-4 sm:px-4 py-10 leading-[35px]">
   <h1 className="text-3xl font-bold mb-4">Privacy Policy</h1>

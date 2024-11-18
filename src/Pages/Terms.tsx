@@ -3,7 +3,13 @@
 export default function Terms() {
   return (
     <>
-
+    <style>
+        {`
+          ul {
+            padding-left: 2rem;
+          }
+        `}
+      </style>
 
 
             <div className="mx-auto max-w-7xl px-4 sm:px-4 py-10 leading-[35px]">

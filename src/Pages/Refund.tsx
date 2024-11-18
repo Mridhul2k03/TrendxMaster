@@ -3,7 +3,13 @@
 export default function Refund() {
   return (
     <>
-      
+      <style>
+        {`
+          ul {
+            padding-left: 2rem;
+          }
+        `}
+      </style>
 
       <div className="mx-auto max-w-7xl px-4 sm:px-4 py-10 leading-[35px]">
   <h1 className="text-3xl font-bold mb-4">Return and Refund Policy</h1>
@@ -34,7 +40,7 @@ export default function Refund() {
   </p>
 
   <h3 className="text-xl font-semibold mt-4">Definitions</h3>
-  <ul className="list-disc list-inside space-y-2">
+  <ul className="list-disc list-inside space-y-2 ">
     <li>
       <strong>Company:</strong> (referred to as either "the Company", "We",
       "Us" or "Our" in this Agreement) refers to Trendx Fashion.com, Kadeeja
