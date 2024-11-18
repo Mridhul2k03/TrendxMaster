@@ -13,7 +13,7 @@ const SingleProduct = () => {
 
   return (
     <section className="relative">
-      <div className="w-full mx-auto container">
+      <div className="w-full px-4 mx-auto md:px-auto container ">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 mx-auto max-md:px-2">
           <div className="img">
             <div className="img-box h-full max-lg:mx-auto">
@@ -105,7 +105,7 @@ const SingleProduct = () => {
               <p className="text-gray-900 text-lg leading-8 font-medium mb-4">
                 Size
               </p>
-              <div className="w-full pb-8 border-b border-gray-100 flex-wrap">
+              <div className="w-full mb-4 md:pb-8 border-b border-gray-100 flex-wrap">
                 <div className="grid grid-cols-3 min-[300px]:grid-cols-5 gap-3 max-w-md">
                   {["S", "M", "L", "XL", "XXL"].map((size) => (
                     <button
@@ -117,7 +117,7 @@ const SingleProduct = () => {
                   ))}
                 </div>
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 py-8">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 py-4 md:py-8">
                 <div className="flex sm:items-center sm:justify-center w-full">
                   <button
                     onClick={handleDecrement}

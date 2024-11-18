@@ -4,7 +4,7 @@ export default function Privacy() {
     <>
       
 
-      <div className="mx-auto max-w-7xl px-4 sm:px-46 py-10">
+      <div className="mx-auto max-w-7xl px-4 sm:px-4 py-10 leading-[35px]">
   <h1 className="text-3xl font-bold mb-4">Privacy Policy</h1>
   <p className="text-sm text-gray-600">
     <strong>Last updated:</strong> November 15, 2024

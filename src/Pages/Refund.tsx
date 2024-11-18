@@ -5,7 +5,7 @@ export default function Refund() {
     <>
       
 
-      <div className="mx-auto max-w-7xl px-4 sm:px-4 py-10">
+      <div className="mx-auto max-w-7xl px-4 sm:px-4 py-10 leading-[35px]">
   <h1 className="text-3xl font-bold mb-4">Return and Refund Policy</h1>
   <p className="text-sm text-gray-600">
     <strong>Effective Date:</strong> November 15, 2024
@@ -25,7 +25,7 @@ export default function Refund() {
     are applicable for any products that You purchased with Us.
   </p>
 
-  <h2 className="text-2xl font-semibold">Interpretation and Definitions</h2>
+  <h2 className="text-2xl font-semibold mt-5">Interpretation and Definitions</h2>
   <h3 className="text-xl font-semibold mt-4">Interpretation</h3>
   <p>
     The words of which the initial letter is capitalized have meanings defined

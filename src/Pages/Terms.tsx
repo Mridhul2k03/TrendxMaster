@@ -6,7 +6,7 @@ export default function Terms() {
 
 
 
-            <div className="mx-auto max-w-7xl px-4 sm:px-4">
+            <div className="mx-auto max-w-7xl px-4 sm:px-4 py-10 leading-[35px]">
                 <h1 className="text-xl font-bold my-4">Terms and Conditions</h1>
                 <p className="mb-4">
                     <strong>Last updated: November 15, 2024</strong>
