@@ -43,7 +43,6 @@ function App() {
 
         <Routes>
 
-
           <Route path="/" element={<Landing />} />
 
           <Route path="/products" element={<Products />} />
@@ -69,8 +68,6 @@ function App() {
 
 
     </>
-
-
 
 
 
