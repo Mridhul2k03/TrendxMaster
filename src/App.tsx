@@ -15,7 +15,7 @@ const SingleProduct = lazy(() => import("./Pages/SingleProduct"))
 const Terms = lazy(() => import("./Pages/Terms"))
 const Privacy = lazy(() => import("./Pages/Privacy"))
 const Refund = lazy(() => import("./Pages/Refund"))
-
+const Whatsapp = lazy(() => import("./components/Whatsapp"))
 function App() {
 
 
@@ -38,6 +38,8 @@ function App() {
 
       </Suspense>
 
+      
+
 
       <Suspense fallback={<div><LoadingSpinner /></div>}>
 
@@ -59,6 +61,13 @@ function App() {
 
       </Suspense>
 
+      <Suspense>
+
+        <Whatsapp />
+
+      </Suspense>
+ 
+ 
 
       <Suspense fallback={<div></div>}>
 

@@ -1,5 +1,7 @@
-
+import BlurFade from "@/components/ui/blur-fade"
 export default function Privacy() {
+
+  
   return (
     <>
       
@@ -10,6 +12,7 @@ export default function Privacy() {
           }
         `}
       </style>
+      <BlurFade delay={0.5} duration={0.5} blur="10px" inView>
 
       <div className="mx-auto max-w-7xl px-4 sm:px-4 py-10 leading-[35px]">
   <h1 className="text-3xl font-bold mb-4">Privacy Policy</h1>
@@ -134,6 +137,8 @@ export default function Privacy() {
     </ul>
   </p>
 </div>
+
+</BlurFade>
 
 
     </>

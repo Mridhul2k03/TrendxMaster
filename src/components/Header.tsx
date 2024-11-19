@@ -170,9 +170,9 @@ export default function Header() {
                         </Popover>
 
 
-                        <a href="#" className="text-sm/6 font-semibold text-gray-900">
+                        {/* <a href="#" className="text-sm/6 font-semibold text-gray-900">
                             Contact Us
-                        </a>
+                        </a> */}
 
 
                     </PopoverGroup>
@@ -276,13 +276,13 @@ export default function Header() {
                                         </DisclosurePanel>
                                     </Disclosure>
 
-                                    <a
+                                    {/* <a
                                         href="#"
                                         onClick={() => setMobileMenuOpen(false)}
                                         className="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50"
                                     >
                                         Contact Us
-                                    </a>
+                                    </a> */}
                                 </div>
 
 

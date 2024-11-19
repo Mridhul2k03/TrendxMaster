@@ -1,4 +1,4 @@
-
+import BlurFade from "@/components/ui/blur-fade"
 
 export default function Terms() {
   return (
@@ -10,6 +10,7 @@ export default function Terms() {
           }
         `}
       </style>
+      <BlurFade delay={0.5} duration={0.5} blur="10px" inView>
 
 
             <div className="mx-auto max-w-7xl px-4 sm:px-4 py-10 leading-[35px]">
@@ -113,7 +114,7 @@ export default function Terms() {
                 </ul>
             </div>
 
-
+</BlurFade>
 
       
     </>

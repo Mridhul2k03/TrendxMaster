@@ -1,4 +1,4 @@
-
+import BlurFade from "@/components/ui/blur-fade"
 
 export default function Refund() {
   return (
@@ -10,6 +10,9 @@ export default function Refund() {
           }
         `}
       </style>
+
+      <BlurFade delay={0.5} duration={0.5} blur="10px" inView>
+
 
       <div className="mx-auto max-w-7xl px-4 sm:px-4 py-10 leading-[35px]">
   <h1 className="text-3xl font-bold mb-4">Return and Refund Policy</h1>
@@ -186,6 +189,8 @@ export default function Refund() {
   </ul>
 </div>
 
+
+</BlurFade>
 
     </>
   )
