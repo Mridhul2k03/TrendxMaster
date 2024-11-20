@@ -18,7 +18,7 @@ export default function Collections() {
             href: '/products',
         },
         {
-            name: 'Footware',
+            name: 'Footweare',
             description: 'Step up your style with our essential footwear',
             imageSrc: 'https://img.freepik.com/free-photo/man-jeans-with-cardboard-bouquet-flowers_114579-2389.jpg?uid=R148571391&ga=GA1.1.784060219.1730799876&semt=ais_hybrid',
             imageAlt: 'Collection of four insulated travel bottles on wooden shelf.',
